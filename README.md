@@ -19,3 +19,4 @@ La calculatrice permet d'effectuer quatre opérations :
 
 ## Objectif
 Mettre en pratique les notions du langage C et le travail collaboratif avec Git et GitHub.
+
